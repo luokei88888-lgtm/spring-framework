@@ -1,0 +1,14 @@
+description = "Spring Debug Demo"
+
+apply plugin: "application"
+
+application {
+    mainClass = "com.demo.Main"
+}
+
+dependencies {
+    implementation(project(":spring-context"))
+    implementation(project(":spring-aop"))
+    implementation("org.aspectj:aspectjweaver")
+    implementation("jakarta.annotation:jakarta.annotation-api")
+}
